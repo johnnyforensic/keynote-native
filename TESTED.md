@@ -95,3 +95,10 @@ All prior fixes are included: the historical poster-name/content guard, optional
 ### Clean release repository and MPL 2.0 packaging
 
 The source tree was copied into a fresh Git history without personal email metadata. The project now includes the official Mozilla Public License v2.0, SPDX notices in comment-compatible source files, and the license and third-party rights notice in both skill installations. The complete 82-test suite passed again after these licensing-only changes. Both isolated trial installations verified all 47 files, including byte-identical LICENSE and NOTICE.
+
+## Muse and Grok Bot exercises (December 23, 2026)
+
+After the consolidated candidate above, the same 47-file package was exercised through two further agent platforms on the author's Mac (Apple silicon, macOS 27.3, Keynote Creator Studio 16.0). These are platform exercises on the reference machine, not independent-machine tests, and they make no new compatibility claims beyond Keynote 16.0.
+
+- **Muse (Carmen, the author's Muse assistant).** Installed with `install.py` into a Muse custom-skills root; all 47 files verified by hash. The suite ran 82 tests with 25 skipped on a runner with no controls registered. On the Mac the package ran under Homebrew Python 3.14.7 (the system `python3` is 3.9.6 and too old). Fresh Basic White seeds for Wide and Standard were created in the app and bootstrapped; both base controls verified (the optional table controls were not registered). The Signal demo built and verified in both sizes (3 slides, 34 objects each). An original nine-slide 1920 × 1080 deck with three generated illustrations and one embedded silent five-second video was authored from a JSON spec; the checker verified 53 objects and five assets. Keynote opened the deck without repair or warnings, and a native PDF export was inspected page by page with no clipped text observed.
+- **Grok Bot (Serena, the author's Grok-based assistant).** Exercised through a shareable bot template that carries the skill. The author reports the run landed successfully; no separate metrics were recorded for this exercise.
