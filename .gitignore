@@ -8,6 +8,7 @@
 !/tests/
 !/tools/
 !/.gitignore
+!/LICENSE
 !/NOTICE.md
 !/README.md
 !/SKILL.md

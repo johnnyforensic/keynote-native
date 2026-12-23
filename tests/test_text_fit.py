@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Native font metrics regression: PDF text extraction alone missed clipped descenders."""
 import unittest
 import sys

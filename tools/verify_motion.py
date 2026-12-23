@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Check the timed 1080p movie exports of this project's synthetic examples."""
 from __future__ import annotations
 import argparse

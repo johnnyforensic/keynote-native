@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Compare a native Keynote PDF export with the decoded document. Local macOS only."""
 from __future__ import annotations
 from collections import Counter

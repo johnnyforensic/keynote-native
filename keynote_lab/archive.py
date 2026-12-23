@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Read .key ZIPs and packages without extraction. All output must be new."""
 from __future__ import annotations
 from collections import Counter

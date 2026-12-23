@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Generate examples using only local source recipes, a registered theme and optional Apple frameworks."""
 from __future__ import annotations
 import argparse

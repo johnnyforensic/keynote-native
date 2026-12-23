@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Page-local PDF position checks. All geometry and PDF controls are synthetic."""
 from copy import deepcopy
 import os

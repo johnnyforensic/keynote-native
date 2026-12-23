@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Synthetic coverage for duplicate native data IDs, never ships Apple theme bytes."""
 from collections import Counter
 from hashlib import sha1

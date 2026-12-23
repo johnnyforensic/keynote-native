@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """One 5×4 native table using a locally created calculation graph.
 
 Rebuild populated cells, offsets, string storage, usage counts and both headers.

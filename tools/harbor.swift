@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 // Deterministic nautical illustration and a silent, moving synthetic video.
 // swift tools/harbor.swift NEW_DIRECTORY
 import Foundation

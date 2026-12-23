@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 interface:
   display_name: "Native Keynote"
   short_description: "Read and create editable Apple Keynote presentations"

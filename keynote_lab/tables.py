@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Read scalar values in the observed TST version-5 storage layout.
 
 Report individual unsupported records instead of inferring display strings. A decimal

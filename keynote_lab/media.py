@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Read only the dimensions needed to author small, explicitly supplied local media.
 
 H.264 is deliberately narrow. No media player, URI or external reference is opened.

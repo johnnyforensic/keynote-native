@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Opt-in hints from fixed object frames. No rendering, structural verdict or edits."""
 from __future__ import annotations
 from collections import Counter

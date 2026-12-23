@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Fast checks for the optional playback analyzer without requiring a movie export."""
 from pathlib import Path
 from tempfile import TemporaryDirectory

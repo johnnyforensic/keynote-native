@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Surgical operations on existing, fully decoded archives, guarded with preconditions."""
 from __future__ import annotations
 from collections import defaultdict

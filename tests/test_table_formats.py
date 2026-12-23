@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Native 5 x 4 scalar storage. All control edits stay in temporary copies."""
 from collections import Counter
 from decimal import Decimal

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Replace a simple, local PNG on one slide while retaining other uses of the same data."""
 from __future__ import annotations
 from collections import defaultdict

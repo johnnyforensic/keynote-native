@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Exercise the portable install outside all real skill roots."""
 from pathlib import Path
 import os

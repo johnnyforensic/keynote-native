@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Small, strict Protobuf wire reader and IWA codec, independent of generated schemas.
 
 Records keep every original field (including unknown extensions), order and raw bytes.

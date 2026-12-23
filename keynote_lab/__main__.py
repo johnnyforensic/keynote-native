@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Local Keynote command line. No network, no in-place mutation."""
 from __future__ import annotations
 import argparse

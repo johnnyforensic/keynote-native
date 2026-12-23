@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 // Read page geometry and text from a local Keynote export. Output goes to the caller's pipe.
 import Foundation
 import PDFKit

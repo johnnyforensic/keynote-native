@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Copy only explicitly supplied files and packages and detect post-capture changes."""
 from __future__ import annotations
 import hashlib

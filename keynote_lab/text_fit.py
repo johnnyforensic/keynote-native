@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Advisory review of new composition text boxes using installed native font metrics."""
 import json
 from pathlib import Path

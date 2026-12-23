@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 // Decode only a local, known Keynote test export. Write anonymous per-frame samples.
 import Foundation
 import AVFoundation

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Layout-assisted native writer using a validated local Basic White document.
 
 Drop both setup slides. Register new components, style records, object references,

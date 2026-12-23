@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 // Conservative font-metric review for explicitly styled Keynote composition text.
 // Does not emulate Keynote or change any geometry. Input and output stay local.
 import Foundation

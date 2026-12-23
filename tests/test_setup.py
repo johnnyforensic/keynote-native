@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Controls are local. The absence of controls must never trigger a download."""
 import json
 import os

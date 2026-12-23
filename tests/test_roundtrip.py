@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Generate all integration fixtures from registered controls and new, synthetic local inputs."""
 import hashlib
 import os

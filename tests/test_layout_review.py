@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Synthetic frame controls plus local, directly authored Keynote files."""
 from contextlib import redirect_stdout
 from hashlib import sha256

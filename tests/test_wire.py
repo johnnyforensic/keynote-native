@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Independent hand-assembled wire cases, malformed inputs and safe text rewriting."""
 import random
 import struct

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Private, byte-preserving capture of a local file or package. No Keynote process required."""
 from __future__ import annotations
 from contextlib import contextmanager

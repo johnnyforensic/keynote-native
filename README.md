@@ -37,7 +37,14 @@ This is an early beta, not a comprehensive replacement for all of Keynote's feat
 
 You'll need Keynote installed, Python 3.11 or later, and a local copy of this repository. Apple's Swift command-line tools enable the optional visual/media checks and the font-metric review. No pip dependencies.
 
-Download or clone this repository, open Terminal in the downloaded folder, and run:
+Use GitHub’s **Code → Download ZIP** and extract it, or clone it in Terminal:
+
+```sh
+git clone https://github.com/johnnyforensic/keynote-native.git
+cd keynote-native
+```
+
+Then, from the repository folder, run:
 
 ```sh
 python3 --version
@@ -99,10 +106,14 @@ The writer serializes native IWA records, slide and layout objects, text, styles
 
 Work with trusted documents. Snapshot the original and choose a new output for each change. A successful read does not imply safe editing of every object. Complex motion paths, rich-text editing, arbitrary attachments, charts and advanced tables, and some other Keynote functions remain incomplete. The CLI reports unsupported cases rather than guessing. Text and layout reviews are advisory; verify every rendered slide, transitions and builds in Keynote.
 
-The preview above is a rendered slide, not the editable deck, reference images, or Apple theme resources. All source decks, generated presentations, private inputs, and local theme controls stay out of version control. Read [NOTICE.md](NOTICE.md) for project rights, dependencies and attribution. This candidate remains private until its owner approves publication and chooses a project license.
+The preview above is a rendered slide, not the editable deck, reference images, or Apple theme resources. All source decks, generated presentations, private inputs, and local theme controls stay out of version control. Read [NOTICE.md](NOTICE.md) for project rights, dependencies and attribution.
+
+## License
+
+Keynote Native itself is licensed under the [Mozilla Public License 2.0](LICENSE). You may use it commercially or personally, modify it, and redistribute it under the license. If you distribute modifications of covered source files, those files remain subject to the MPL. Separate proprietary components may be combined with the covered code under the license’s terms. See the [Mozilla FAQ](https://www.mozilla.org/en-US/MPL/2.0/FAQ/) and [NOTICE.md](NOTICE.md) for details and the scope of the documentation preview.
 
 ## Contributing
 
-Please describe issues with the app and macOS versions, the command and sanitized diagnostic, and a minimal synthetic reproduction. Do not upload personal presentations, Apple theme files, copyrighted media, or secrets. For a proposed change, fork the repository and open a pull request after it is public. Changes to the upstream project require maintainer review.
+Please describe issues with the app and macOS versions, the command and sanitized diagnostic, and a minimal synthetic reproduction. Do not upload personal presentations, Apple theme files, copyrighted media, or secrets. For a proposed change, fork the repository and open a pull request once the repository is public. Changes to the upstream project require maintainer review.
 
 Made by John Irvine and Penny. Not affiliated with or endorsed by Apple, OpenAI or Anthropic.

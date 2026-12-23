@@ -1,6 +1,6 @@
 # Rights and dependencies
 
-This is a privately shared evaluation build. No public license has been selected for this project. Obtain the owner's permission before redistributing it, changing its visibility or publishing generated samples. A repository's visibility does not set a software license.
+Copyright 2026 John Irvine, to the extent applicable. The project's own source code, skill instructions, documentation, tests, configuration, and example source recipes are available under the [Mozilla Public License, Version 2.0](LICENSE). See the license in the repository root and the notices on individual source files. Files without a comment syntax (including JSON and TSV recipes) are covered by this notice. The MPL does not apply to Apple resources, the standalone rendered workshop preview, or a user's generated presentations or separately supplied media. Those materials have their own applicable rights. The upstream MIT notice below applies only to the upstream reference, not the project's own code.
 
 ## What travels with the code
 

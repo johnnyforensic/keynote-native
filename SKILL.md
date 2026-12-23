@@ -5,6 +5,8 @@ description: Inspect, extract, edit a copy of, or create editable Apple Keynote 
 
 # Native Keynote
 
+Project source: Mozilla Public License 2.0; see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
+
 Use the implementation packaged beside this file. Run `python3 -m keynote_lab --help` from the directory containing `keynote_lab/`. Read only the relevant sections of [the field guide](docs/AUTHORING.md). The Mac app and local controls are separate dependencies. Keynote Creator Studio 16.0 (7052.0.68) is the tested platform; earlier versions are best-effort only.
 
 ## Read or change an existing file

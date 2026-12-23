@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Compare a direct edit or a native save against a known baseline without printing content."""
 from __future__ import annotations
 from collections import Counter

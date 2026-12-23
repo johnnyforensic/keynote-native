@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Resolve the presentation object graph, retaining IDs for unmodeled material."""
 from __future__ import annotations
 from collections import Counter

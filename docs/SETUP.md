@@ -89,7 +89,7 @@ After registration, run `python3 -m unittest discover -s tests -p test_table_for
 
 ## Optional Codex skill
 
-Check the source and [rights notice](../NOTICE.md) first. Use the checkout for the commands below. The installer copies a fixed list of UTF-8 files into `$CODEX_HOME/skills/keynote-native`, defaulting to `~/.codex/skills/keynote-native`. It refuses existing paths. The installed copy includes the CLI and recipes and needs no link back to the repository.
+Check the source and [rights notice](../NOTICE.md) first. Use the checkout for the commands below. The installer copies a fixed list of UTF-8 files, including LICENSE and NOTICE, into `$CODEX_HOME/skills/keynote-native`, defaulting to `~/.codex/skills/keynote-native`. It refuses existing paths. The installed copy includes the CLI and recipes and needs no link back to the repository.
 
 ```sh
 python3 install.py install

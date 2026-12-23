@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Check the direct examples. Optional native check uses the exact edits in docs/VERIFY.md."""
 from __future__ import annotations
 import argparse

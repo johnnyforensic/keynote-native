@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Encode native transitions, object build definitions and ordered click steps."""
 from __future__ import annotations
 from uuid import uuid4

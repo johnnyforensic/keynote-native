@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Install, verify or move the exact local skill package. No network or administrator access."""
 from __future__ import annotations
 import argparse
@@ -14,7 +15,7 @@ MODULES="""__init__ __main__ adjust archive bootstrap compare create drawing eff
 layout_review media outline proof read snapshot table_writer tables text_fit verify wire write""".split()
 RECIPES="""one-slide signal-4x3 signal-hd table-4x3 table-hd watch-4x3 watch-hd watch-16x9""".split()
 FILES=(
-    'SKILL.md','agents/openai.yaml','NOTICE.md',
+    'SKILL.md','agents/openai.yaml','LICENSE','NOTICE.md',
     'docs/SETUP.md','docs/AUTHORING.md','docs/VERIFY.md','docs/FORMAT.md',
     *(f'keynote_lab/{name}.py' for name in MODULES),'keynote_lab/pdf_text.swift','keynote_lab/text_fit.swift',
     *(f'examples/{name}.json' for name in RECIPES),'examples/setup.tsv',

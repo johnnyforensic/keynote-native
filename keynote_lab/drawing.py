@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """TSP.Path support for closed fills and the local font families tested in Keynote."""
 from __future__ import annotations
 import math

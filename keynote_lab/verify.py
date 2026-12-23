@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Structural and expected-value checks. These cannot certify application rendering."""
 from __future__ import annotations
 from hashlib import sha256

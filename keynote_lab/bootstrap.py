@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Bind the writer to fresh local Keynote documents. No theme data lives in this package."""
 from __future__ import annotations
 from contextlib import contextmanager

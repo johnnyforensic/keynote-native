@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Container support and new-output guarantees. Local fixtures are generated or supplied explicitly."""
 from __future__ import annotations
 import hashlib

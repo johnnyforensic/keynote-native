@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Produce a private, readable UTF-8 transcript without fetching linked resources."""
 from __future__ import annotations
 from .read import flatten

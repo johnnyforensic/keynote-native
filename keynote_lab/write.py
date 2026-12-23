@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 """Conservative native edits to a new .key. All mutations operate in memory."""
 from __future__ import annotations
 from collections import defaultdict
