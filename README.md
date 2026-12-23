@@ -39,6 +39,8 @@ This is an early beta, not a comprehensive replacement for all of Keynote's feat
 
 You'll need Keynote installed, Python 3.11 or later, and a local copy of this repository. Apple's Swift command-line tools enable the optional visual/media checks and the font-metric review. No pip dependencies.
 
+Here are the manual steps, but it's much easier to point your AI of choice to this repo and say "Set this up for me."
+
 Use GitHub’s **Code → Download ZIP** and extract it, or clone it in Terminal:
 
 ```sh
