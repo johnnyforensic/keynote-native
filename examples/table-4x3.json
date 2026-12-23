@@ -1,0 +1,109 @@
+{
+  "size": [
+    1024,
+    768
+  ],
+  "slides": [
+    {
+      "background": "#FAF6ED",
+      "title": {
+        "text": "The tide turns at North Pier",
+        "box": [
+          62,
+          60,
+          900,
+          100
+        ],
+        "font": "Georgia",
+        "size": 56,
+        "bold": false,
+        "color": "#102940"
+      },
+      "objects": [
+        {
+          "type": "text",
+          "text": "Four readings above a shared reference point",
+          "box": [
+            62,
+            174,
+            900,
+            68
+          ],
+          "font": "Avenir Next",
+          "size": 29,
+          "color": "#22625B"
+        },
+        {
+          "type": "table",
+          "box": [
+            62,
+            284,
+            900,
+            343
+          ],
+          "rows": [
+            [
+              "Station",
+              "Level (m)",
+              "Local time",
+              "Rising"
+            ],
+            [
+              "West",
+              0.75,
+              "06:00",
+              true
+            ],
+            [
+              "North",
+              -0.5,
+              "07:00",
+              false
+            ],
+            [
+              "West",
+              1.125,
+              "08:00",
+              true
+            ],
+            [
+              "South",
+              0,
+              "09:00",
+              null
+            ]
+          ]
+        }
+      ],
+      "notes": "Every reading is simulated. South has no direction measurement."
+    },
+    {
+      "title": {
+        "text": "West rose by 0.375 m",
+        "box": [
+          62,
+          60,
+          900,
+          100
+        ],
+        "font": "Georgia",
+        "size": 58,
+        "bold": false
+      },
+      "body": {
+        "box": [
+          62,
+          245,
+          900,
+          380
+        ],
+        "items": [
+          "At 06:00, West measured 0.75 m.",
+          "At 08:00, West measured 1.125 m."
+        ],
+        "size": 36
+      },
+      "notes": "Return to the table and edit a single cell."
+    }
+  ]
+}

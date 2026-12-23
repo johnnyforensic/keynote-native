@@ -1,0 +1,4 @@
+interface:
+  display_name: "Native Keynote"
+  short_description: "Read and create editable Apple Keynote presentations"
+  default_prompt: "Use $keynote-native to read or author an editable Apple Keynote presentation on this Mac and verify a local copy."

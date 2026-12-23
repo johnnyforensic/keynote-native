@@ -1,0 +1,456 @@
+{
+  "size": [
+    1920,
+    1080
+  ],
+  "slides": [
+    {
+      "background": "#FCF6E8",
+      "title": {
+        "text": "Watch the lamps",
+        "box": [
+          117.0,
+          120.0,
+          1686.0,
+          153.0
+        ],
+        "font": "Georgia",
+        "size": 93.0,
+        "color": "#102940",
+        "bold": false
+      },
+      "objects": [
+        {
+          "type": "text",
+          "text": "A HARBOR EXERCISE",
+          "box": [
+            121.5,
+            55.5,
+            750.0,
+            66.0
+          ],
+          "size": 27.0,
+          "color": "#B34035",
+          "font": "Avenir Next",
+          "bold": true,
+          "align": "left",
+          "italic": false
+        },
+        {
+          "type": "text",
+          "text": "There are two lights on the pier.",
+          "box": [
+            121.5,
+            282.0,
+            1677.0,
+            99.0
+          ],
+          "size": 48.0,
+          "color": "#405967",
+          "font": "Avenir Next",
+          "bold": false,
+          "align": "left",
+          "italic": false
+        },
+        {
+          "type": "rect",
+          "box": [
+            132.0,
+            700.5,
+            1656.0,
+            7.5
+          ],
+          "fill": "#305676"
+        },
+        {
+          "type": "rect",
+          "box": [
+            658.5,
+            586.5,
+            21.0,
+            120.0
+          ],
+          "fill": "#305676"
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            570.0,
+            463.5,
+            198.0,
+            198.0
+          ],
+          "fill": "#305676"
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            591.0,
+            484.5,
+            156.0,
+            156.0
+          ],
+          "fill": "#FFCF82"
+        },
+        {
+          "type": "text",
+          "text": "West",
+          "box": [
+            489.0,
+            735.0,
+            360.0,
+            90.0
+          ],
+          "size": 42.0,
+          "color": "#102940",
+          "font": "Avenir Next",
+          "bold": true,
+          "align": "center",
+          "italic": false
+        },
+        {
+          "type": "rect",
+          "box": [
+            1240.5,
+            586.5,
+            21.0,
+            120.0
+          ],
+          "fill": "#305676"
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            1152.0,
+            463.5,
+            198.0,
+            198.0
+          ],
+          "fill": "#305676"
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            1173.0,
+            484.5,
+            156.0,
+            156.0
+          ],
+          "fill": "#FFCF82"
+        },
+        {
+          "type": "text",
+          "text": "East",
+          "box": [
+            1071.0,
+            735.0,
+            360.0,
+            90.0
+          ],
+          "size": 42.0,
+          "color": "#102940",
+          "font": "Avenir Next",
+          "bold": true,
+          "align": "center",
+          "italic": false
+        }
+      ],
+      "notes": "Introduce the west lamp on the left and the east lamp on the right. Ask the audience to watch both lights.",
+      "transition": {
+        "effect": "wipe",
+        "seconds": 1.2
+      }
+    },
+    {
+      "background": "#102940",
+      "title": {
+        "text": "Which light goes out?",
+        "box": [
+          117.0,
+          120.0,
+          1686.0,
+          153.0
+        ],
+        "font": "Georgia",
+        "size": 90.0,
+        "color": "#FCF6E8",
+        "bold": false
+      },
+      "objects": [
+        {
+          "type": "text",
+          "text": "LOOK CLOSELY",
+          "box": [
+            121.5,
+            55.5,
+            750.0,
+            66.0
+          ],
+          "size": 27.0,
+          "color": "#95CFCC",
+          "font": "Avenir Next",
+          "bold": true,
+          "align": "left",
+          "italic": false
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            502.5,
+            396.0,
+            333.0,
+            333.0
+          ],
+          "fill": "#305676"
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            522.0,
+            415.5,
+            294.0,
+            294.0
+          ],
+          "fill": "#081C2D"
+        },
+        {
+          "type": "text",
+          "text": "West",
+          "box": [
+            489.0,
+            763.5,
+            360.0,
+            91.5
+          ],
+          "size": 43.5,
+          "color": "#FCF6E8",
+          "font": "Avenir Next",
+          "bold": true,
+          "align": "center",
+          "italic": false
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            1084.5,
+            396.0,
+            333.0,
+            333.0
+          ],
+          "fill": "#305676"
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            1104.0,
+            415.5,
+            294.0,
+            294.0
+          ],
+          "fill": "#081C2D"
+        },
+        {
+          "type": "text",
+          "text": "East",
+          "box": [
+            1071.0,
+            763.5,
+            360.0,
+            91.5
+          ],
+          "size": 43.5,
+          "color": "#FCF6E8",
+          "font": "Avenir Next",
+          "bold": true,
+          "align": "center",
+          "italic": false
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            546.0,
+            439.5,
+            246.0,
+            246.0
+          ],
+          "fill": "#FFCF82"
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            1128.0,
+            439.5,
+            246.0,
+            246.0
+          ],
+          "fill": "#FFCF82"
+        }
+      ],
+      "notes": "Pause briefly with both lights on. Click once to fade out the west lamp. Accept an answer before continuing.",
+      "transition": {
+        "effect": "grid",
+        "seconds": 1.0
+      },
+      "builds": [
+        {
+          "object": 7,
+          "effect": "dissolve-out",
+          "seconds": 1.5
+        }
+      ]
+    },
+    {
+      "background": "#FCF6E8",
+      "title": {
+        "text": "The west lamp went out",
+        "box": [
+          117.0,
+          120.0,
+          1686.0,
+          153.0
+        ],
+        "font": "Georgia",
+        "size": 81.0,
+        "color": "#102940",
+        "bold": false
+      },
+      "objects": [
+        {
+          "type": "text",
+          "text": "WHAT CHANGED",
+          "box": [
+            121.5,
+            55.5,
+            750.0,
+            66.0
+          ],
+          "size": 27.0,
+          "color": "#B34035",
+          "font": "Avenir Next",
+          "bold": true,
+          "align": "left",
+          "italic": false
+        },
+        {
+          "type": "text",
+          "text": "The east lamp stayed on.",
+          "box": [
+            121.5,
+            282.0,
+            1677.0,
+            99.0
+          ],
+          "size": 48.0,
+          "color": "#405967",
+          "font": "Avenir Next",
+          "bold": false,
+          "align": "left",
+          "italic": false
+        },
+        {
+          "type": "rect",
+          "box": [
+            132.0,
+            700.5,
+            1656.0,
+            7.5
+          ],
+          "fill": "#305676"
+        },
+        {
+          "type": "rect",
+          "box": [
+            658.5,
+            586.5,
+            21.0,
+            120.0
+          ],
+          "fill": "#305676"
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            570.0,
+            463.5,
+            198.0,
+            198.0
+          ],
+          "fill": "#305676"
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            591.0,
+            484.5,
+            156.0,
+            156.0
+          ],
+          "fill": "#102940"
+        },
+        {
+          "type": "text",
+          "text": "West",
+          "box": [
+            489.0,
+            735.0,
+            360.0,
+            90.0
+          ],
+          "size": 42.0,
+          "color": "#102940",
+          "font": "Avenir Next",
+          "bold": true,
+          "align": "center",
+          "italic": false
+        },
+        {
+          "type": "rect",
+          "box": [
+            1240.5,
+            586.5,
+            21.0,
+            120.0
+          ],
+          "fill": "#305676"
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            1152.0,
+            463.5,
+            198.0,
+            198.0
+          ],
+          "fill": "#305676"
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            1173.0,
+            484.5,
+            156.0,
+            156.0
+          ],
+          "fill": "#FFCF82"
+        },
+        {
+          "type": "text",
+          "text": "East",
+          "box": [
+            1071.0,
+            735.0,
+            360.0,
+            90.0
+          ],
+          "size": 42.0,
+          "color": "#102940",
+          "font": "Avenir Next",
+          "bold": true,
+          "align": "center",
+          "italic": false
+        }
+      ],
+      "notes": "The left light was the one that faded. Ask how the labels helped identify it."
+    }
+  ]
+}

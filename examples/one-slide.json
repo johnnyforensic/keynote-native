@@ -1,0 +1,23 @@
+{
+  "size": [1024, 768],
+  "slides": [
+    {
+      "background": "#FCF6E8",
+      "title": {
+        "text": "Which light is on?",
+        "box": [62, 82, 910, 115],
+        "font": "Georgia",
+        "bold": false,
+        "size": 61,
+        "color": "#102940"
+      },
+      "objects": [
+        {"type": "ellipse", "box": [120, 269, 136, 136], "fill": "#FFCF82"},
+        {"type": "text", "text": "The west lamp", "box": [298, 280, 605, 106],
+         "size": 43, "font": "Avenir Next", "bold": true, "color": "#102940"}
+      ],
+      "builds": [{"object": 1, "effect": "dissolve", "seconds": 0.8}],
+      "notes": "Wait for an answer before revealing the label."
+    }
+  ]
+}

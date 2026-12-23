@@ -1,0 +1,739 @@
+{
+  "size": [
+    1024,
+    768
+  ],
+  "layouts": [
+    {
+      "name": "Coastal field notes",
+      "background": "#FCF6E8",
+      "objects": [
+        {
+          "type": "ellipse",
+          "box": [
+            58,
+            37,
+            14,
+            14
+          ],
+          "fill": "#B34035"
+        },
+        {
+          "type": "text",
+          "text": "HARBOR STUDY",
+          "box": [
+            80,
+            25,
+            312,
+            39
+          ],
+          "size": 18,
+          "color": "#B34035",
+          "font": "Avenir Next",
+          "bold": true,
+          "align": "left",
+          "italic": false
+        },
+        {
+          "type": "rect",
+          "box": [
+            258,
+            43,
+            708,
+            2
+          ],
+          "fill": "#C2D4CE"
+        }
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "title": {
+        "text": "The harbor light",
+        "box": [
+          52,
+          98,
+          908,
+          121
+        ],
+        "font": "Georgia",
+        "size": 78,
+        "color": "#FCF6E8",
+        "bold": false
+      },
+      "background": {
+        "asset": "harbor",
+        "mode": "fill"
+      },
+      "objects": [
+        {
+          "type": "text",
+          "text": "A COASTAL FIELD NOTE",
+          "box": [
+            56,
+            57,
+            610,
+            43
+          ],
+          "size": 18,
+          "color": "#FFCF82",
+          "font": "Avenir Next",
+          "bold": true,
+          "align": "left",
+          "italic": false
+        },
+        {
+          "type": "text",
+          "text": "What makes a steady lamp look like it flashes?",
+          "box": [
+            55,
+            211,
+            908,
+            67
+          ],
+          "size": 25,
+          "color": "#FCF6E8",
+          "font": "Avenir Next",
+          "bold": false,
+          "align": "left",
+          "italic": false
+        }
+      ],
+      "transition": {
+        "effect": "dissolve",
+        "seconds": 1.2
+      },
+      "notes": "The setting is imaginary. Ask the audience to look for the tower and follow the beam. This is an illustration, not a navigation aid."
+    },
+    {
+      "layout": "Coastal field notes",
+      "title": {
+        "text": "A landmark by day",
+        "box": [
+          53,
+          78,
+          908,
+          92
+        ],
+        "font": "Georgia",
+        "size": 53,
+        "color": "#102940",
+        "bold": false
+      },
+      "body": {
+        "items": [
+          "Two red bands",
+          "A dark lantern roof",
+          "A cottage on the right"
+        ],
+        "box": [
+          53,
+          258,
+          422,
+          300
+        ],
+        "font": "Avenir Next",
+        "size": 26,
+        "space_before": 20,
+        "color": "#102940"
+      },
+      "objects": [
+        {
+          "type": "image",
+          "asset": "day",
+          "box": [
+            502,
+            227,
+            464,
+            348.0
+          ],
+          "alt": "Two red bands on a lighthouse above the bay. A small cottage stands to the right."
+        },
+        {
+          "type": "text",
+          "text": "02",
+          "box": [
+            889,
+            707,
+            83,
+            40
+          ],
+          "size": 18,
+          "color": "#B34035",
+          "font": "Avenir Next",
+          "bold": true,
+          "align": "right",
+          "italic": false
+        }
+      ],
+      "notes": "Ask which details would still be easy to see from across the bay. The tower has two red bands. Its silhouette and the cottage help distinguish it in daylight."
+    },
+    {
+      "title": {
+        "text": "Why does it seem to blink?",
+        "box": [
+          53,
+          77,
+          908,
+          104
+        ],
+        "font": "Georgia",
+        "size": 51,
+        "color": "#FCF6E8",
+        "bold": false
+      },
+      "background": "#102940",
+      "objects": [
+        {
+          "type": "text",
+          "text": "VIEW FROM ABOVE",
+          "box": [
+            55,
+            26,
+            520,
+            46
+          ],
+          "size": 18,
+          "color": "#95CFCC",
+          "font": "Avenir Next",
+          "bold": true,
+          "align": "left",
+          "italic": false
+        },
+        {
+          "type": "text",
+          "text": "03",
+          "box": [
+            889,
+            707,
+            83,
+            40
+          ],
+          "size": 18,
+          "color": "#95CFCC",
+          "font": "Avenir Next",
+          "bold": true,
+          "align": "right",
+          "italic": false
+        },
+        {
+          "type": "rect",
+          "box": [
+            167,
+            370,
+            653,
+            2
+          ],
+          "fill": "#305676"
+        },
+        {
+          "type": "polygon",
+          "box": [
+            119,
+            250,
+            701,
+            242
+          ],
+          "fill": "#FDD393",
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0.5
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            733,
+            284,
+            174,
+            174
+          ],
+          "fill": "#305676"
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            754,
+            305,
+            132,
+            132
+          ],
+          "fill": "#102940"
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            781,
+            332,
+            78,
+            78
+          ],
+          "fill": "#FFCF82"
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            146,
+            350,
+            42,
+            42
+          ],
+          "fill": "#102940"
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            154,
+            358,
+            26,
+            26
+          ],
+          "fill": "#95CFCC"
+        },
+        {
+          "type": "text",
+          "text": "Observer",
+          "box": [
+            53,
+            499,
+            228,
+            55
+          ],
+          "size": 25,
+          "color": "#FCF6E8",
+          "font": "Avenir Next",
+          "bold": true,
+          "align": "center",
+          "italic": false
+        },
+        {
+          "type": "text",
+          "text": "Lantern",
+          "box": [
+            700,
+            499,
+            240,
+            55
+          ],
+          "size": 25,
+          "color": "#FCF6E8",
+          "font": "Avenir Next",
+          "bold": true,
+          "align": "center",
+          "italic": false
+        },
+        {
+          "type": "text",
+          "text": "The lamp stays on as the beam turns away.",
+          "box": [
+            51,
+            599,
+            922,
+            79
+          ],
+          "size": 31,
+          "color": "#FFCF82",
+          "font": "Georgia",
+          "bold": false,
+          "align": "center",
+          "italic": true
+        }
+      ],
+      "builds": [
+        {
+          "object": 3,
+          "effect": "appear"
+        },
+        {
+          "object": 11,
+          "effect": "dissolve",
+          "seconds": 1.2
+        }
+      ],
+      "transition": {
+        "effect": "dissolve",
+        "seconds": 0.8
+      },
+      "notes": "First click reveals the direction of the beam. The second reveals the explanation. A rotating optical system can make a continuously lit lamp appear to flash to an observer in a fixed position."
+    },
+    {
+      "layout": "Coastal field notes",
+      "title": {
+        "text": "Watch one sweep",
+        "box": [
+          53,
+          78,
+          908,
+          91
+        ],
+        "font": "Georgia",
+        "size": 53,
+        "color": "#102940",
+        "bold": false
+      },
+      "objects": [
+        {
+          "type": "movie",
+          "asset": "film",
+          "poster": "poster",
+          "box": [
+            128,
+            182,
+            768,
+            432
+          ],
+          "alt": "The lighthouse beam swings over the water in a four-second silent clip."
+        },
+        {
+          "type": "text",
+          "text": "Follow the beam as it fades and brightens again.",
+          "box": [
+            68,
+            638,
+            888,
+            55
+          ],
+          "size": 24,
+          "color": "#405967",
+          "font": "Avenir Next",
+          "bold": false,
+          "align": "center",
+          "italic": false
+        },
+        {
+          "type": "text",
+          "text": "04",
+          "box": [
+            889,
+            707,
+            83,
+            40
+          ],
+          "size": 18,
+          "color": "#B34035",
+          "font": "Avenir Next",
+          "bold": true,
+          "align": "right",
+          "italic": false
+        }
+      ],
+      "builds": [
+        {
+          "object": 0,
+          "effect": "play"
+        }
+      ],
+      "notes": "Click to play the four-second silent clip. The side view exaggerates how visible a beam is in the air. The motion is illustrative and does not specify the light characteristic of a real station."
+    },
+    {
+      "layout": "Coastal field notes",
+      "title": {
+        "text": "How far apart are the flashes?",
+        "box": [
+          53,
+          77,
+          914,
+          93
+        ],
+        "font": "Georgia",
+        "size": 48,
+        "color": "#102940",
+        "bold": false
+      },
+      "objects": [
+        {
+          "type": "text",
+          "text": "4 seconds",
+          "box": [
+            51,
+            212,
+            483,
+            108
+          ],
+          "size": 59,
+          "color": "#B34035",
+          "font": "Georgia",
+          "bold": false,
+          "align": "left",
+          "italic": false
+        },
+        {
+          "type": "text",
+          "text": "Count from the start of one flash\nto the start of the next.",
+          "box": [
+            54,
+            324,
+            476,
+            127
+          ],
+          "size": 25,
+          "color": "#405967",
+          "font": "Avenir Next",
+          "bold": false,
+          "align": "left",
+          "italic": false
+        },
+        {
+          "type": "rect",
+          "box": [
+            70,
+            471,
+            406,
+            3
+          ],
+          "fill": "#C2D4CE"
+        },
+        {
+          "type": "pdf",
+          "asset": "dial",
+          "box": [
+            566,
+            228,
+            400,
+            300.0
+          ],
+          "alt": "A stopwatch dial with one bright mark at the start of the cycle."
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            59.0,
+            461,
+            22,
+            22
+          ],
+          "fill": "#B34035"
+        },
+        {
+          "type": "text",
+          "text": "0",
+          "box": [
+            41.0,
+            490,
+            58,
+            46
+          ],
+          "size": 22,
+          "color": "#102940",
+          "font": "Avenir Next",
+          "bold": true,
+          "align": "center",
+          "italic": false
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            166.5,
+            467,
+            10,
+            10
+          ],
+          "fill": "#405967"
+        },
+        {
+          "type": "text",
+          "text": "1",
+          "box": [
+            142.5,
+            490,
+            58,
+            46
+          ],
+          "size": 22,
+          "color": "#102940",
+          "font": "Avenir Next",
+          "bold": false,
+          "align": "center",
+          "italic": false
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            268.0,
+            467,
+            10,
+            10
+          ],
+          "fill": "#405967"
+        },
+        {
+          "type": "text",
+          "text": "2",
+          "box": [
+            244.0,
+            490,
+            58,
+            46
+          ],
+          "size": 22,
+          "color": "#102940",
+          "font": "Avenir Next",
+          "bold": false,
+          "align": "center",
+          "italic": false
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            369.5,
+            467,
+            10,
+            10
+          ],
+          "fill": "#405967"
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "box": [
+            345.5,
+            490,
+            58,
+            46
+          ],
+          "size": 22,
+          "color": "#102940",
+          "font": "Avenir Next",
+          "bold": false,
+          "align": "center",
+          "italic": false
+        },
+        {
+          "type": "ellipse",
+          "box": [
+            465.0,
+            461,
+            22,
+            22
+          ],
+          "fill": "#B34035"
+        },
+        {
+          "type": "text",
+          "text": "4",
+          "box": [
+            447.0,
+            490,
+            58,
+            46
+          ],
+          "size": 22,
+          "color": "#102940",
+          "font": "Avenir Next",
+          "bold": true,
+          "align": "center",
+          "italic": false
+        },
+        {
+          "type": "text",
+          "text": "Seconds",
+          "box": [
+            54,
+            548,
+            438,
+            45
+          ],
+          "size": 21,
+          "color": "#405967",
+          "font": "Avenir Next",
+          "bold": false,
+          "align": "center",
+          "italic": false
+        },
+        {
+          "type": "text",
+          "text": "05",
+          "box": [
+            889,
+            707,
+            83,
+            40
+          ],
+          "size": 18,
+          "color": "#B34035",
+          "font": "Avenir Next",
+          "bold": true,
+          "align": "right",
+          "italic": false
+        }
+      ],
+      "notes": "Use this fictional pattern. Measure start to start. Light and darkness together last four seconds. The red circles mark successive flash starts. The three smaller marks show the intervening seconds."
+    },
+    {
+      "layout": "Blank",
+      "objects": [
+        {
+          "type": "image",
+          "asset": "harbor",
+          "box": [
+            0,
+            0,
+            1024,
+            768
+          ],
+          "alt": "The lighthouse at the entrance to the harbor at dusk."
+        },
+        {
+          "type": "text",
+          "text": "ONE FLASH EVERY FOUR SECONDS",
+          "box": [
+            55,
+            58,
+            908,
+            41
+          ],
+          "size": 18,
+          "color": "#FFCF82",
+          "font": "Avenir Next",
+          "bold": true,
+          "align": "left",
+          "italic": false
+        },
+        {
+          "type": "text",
+          "text": "When is the next flash?",
+          "box": [
+            52,
+            109,
+            913,
+            115
+          ],
+          "size": 61,
+          "color": "#FCF6E8",
+          "font": "Georgia",
+          "bold": false,
+          "align": "left",
+          "italic": false
+        },
+        {
+          "type": "text",
+          "text": "0 s      4 s      8 s      …",
+          "box": [
+            55,
+            215,
+            655,
+            64
+          ],
+          "size": 31,
+          "color": "#FFCF82",
+          "font": "Avenir Next",
+          "bold": true,
+          "align": "left",
+          "italic": false
+        }
+      ],
+      "notes": "After 0, 4 and 8 seconds, the next flash begins at 12 seconds. Ask the audience what they measured to reach that answer."
+    }
+  ]
+}

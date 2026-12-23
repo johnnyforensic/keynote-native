@@ -1,0 +1,109 @@
+{
+  "size": [
+    1920,
+    1080
+  ],
+  "slides": [
+    {
+      "background": "#FAF6ED",
+      "title": {
+        "text": "The tide turns at North Pier",
+        "box": [
+          125,
+          100,
+          1670,
+          126
+        ],
+        "font": "Georgia",
+        "size": 83,
+        "bold": false,
+        "color": "#102940"
+      },
+      "objects": [
+        {
+          "type": "text",
+          "text": "Four readings above a shared reference point",
+          "box": [
+            125,
+            258,
+            1670,
+            90
+          ],
+          "font": "Avenir Next",
+          "size": 41,
+          "color": "#22625B"
+        },
+        {
+          "type": "table",
+          "box": [
+            125,
+            388,
+            1670,
+            516
+          ],
+          "rows": [
+            [
+              "Station",
+              "Level (m)",
+              "Local time",
+              "Rising"
+            ],
+            [
+              "West",
+              0.75,
+              "06:00",
+              true
+            ],
+            [
+              "North",
+              -0.5,
+              "07:00",
+              false
+            ],
+            [
+              "West",
+              1.125,
+              "08:00",
+              true
+            ],
+            [
+              "South",
+              0,
+              "09:00",
+              null
+            ]
+          ]
+        }
+      ],
+      "notes": "Every reading is simulated. South has no direction measurement."
+    },
+    {
+      "title": {
+        "text": "West rose by 0.375 m",
+        "box": [
+          125,
+          100,
+          1670,
+          126
+        ],
+        "font": "Georgia",
+        "size": 84,
+        "bold": false
+      },
+      "body": {
+        "box": [
+          125,
+          320,
+          1670,
+          540
+        ],
+        "items": [
+          "At 06:00, West measured 0.75 m.",
+          "At 08:00, West measured 1.125 m."
+        ],
+        "size": 50
+      },
+      "notes": "Return to the table and edit a single cell."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Area	Depth	Minute	Ready
+North	1	10	A
+South	2	20	B
+East	3	30	TRUE
+North	4	40	FALSE
