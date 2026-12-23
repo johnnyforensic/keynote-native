@@ -2,7 +2,7 @@
 
 **Give your AI assistant the ability to create and edit real Apple Keynote presentations (.key) on your Mac.** Not PowerPoint conversions, not flattened screenshots: native, editable Keynote documents.
 
-Use it from Terminal, or install it as a reusable local skill for **OpenAI Codex** or **Claude Code**. The author also uses it with Penny, his Mac-connected ChatGPT assistant. A browser-only ChatGPT conversation without access to your Mac is not a supported installation.
+Use it from Terminal, install it as a reusable local skill for **OpenAI Codex**, **Claude Code** or **Muse**, or drive it through a shareable **Grok Bot** template. The author also uses it with Penny, his Mac-connected ChatGPT assistant. A browser-only ChatGPT conversation without access to your Mac is not a supported installation.
 
 ![An editable native Keynote slide from the Slopcore workshop, with clay background, apricot accents, bold headings, and an illustrated storyboard](docs/images/slopcore-workshop.jpg)
 
@@ -29,6 +29,8 @@ Everything runs locally on your Mac. The skill does not require an API key, a ho
 
 - **OpenAI Codex / Mac-backed ChatGPT:** developed and exercised through the author's local workflow; native editing, saving, reopening, PDF export and animated playback checked on the author's Mac.
 - **Claude Code:** the original portable build was independently installed and tested on a second Mac. A separate Claude-only run created and edited native decks without Codex participation. Subsequent fixes were tested locally, not independently on that second Mac.
+- **Muse:** installed and exercised by Carmen, the author's Muse assistant, on the author's Mac on December 23, 2026 — a different agent platform on the reference machine, not an independent-machine test. The hash-verified install passed the 82-test suite; Wide and Standard controls were bootstrapped from seeds created in the app; the Signal demos verified in both sizes; and an original nine-slide deck with three generated illustrations and an embedded silent video was authored, checked and opened in Keynote without repair.
+- **Grok Bot:** exercised by Serena, the author's Grok-based assistant, through a shareable bot template that carries the skill — the same local package, driven from Grok rather than installed into a skills folder.
 - **The current candidate:** 82 local tests passed, both isolated skill installations verified, and the duplicate-image crash regression opened and exported successfully in Keynote. See [TESTED.md](TESTED.md) for the exact evidence, versions, and limitations.
 
 This is an early beta, not a comprehensive replacement for all of Keynote's features.
@@ -51,6 +53,8 @@ python3 --version
 python3 -m keynote_lab --help
 python3 -m keynote_lab status
 ```
+
+If `python3 --version` prints 3.9.x, that is Apple's Xcode Python and it is too old for this package. Install a current Python (for example Homebrew's) and use that `python3` for every command here.
 
 If you only want to read or edit an existing document, you can [start there](docs/AUTHORING.md#read-and-edit-a-copy). Authoring new presentations needs a one-time local setup so your installed Keynote supplies its own theme; no Apple theme files are shipped.
 
@@ -82,10 +86,12 @@ The full [Mac setup guide](docs/SETUP.md) covers Standard, optional tables, medi
 
 After reviewing [SKILL.md](SKILL.md), [install.py](install.py) and [NOTICE.md](NOTICE.md), run from the repository folder:
 
-| OpenAI Codex | Claude Code |
-| --- | --- |
-| `python3 install.py install` | `python3 install.py install --skills-root "$HOME/.claude/skills"` |
-| `python3 install.py verify` | `python3 install.py verify --skills-root "$HOME/.claude/skills"` |
+| OpenAI Codex | Claude Code | Muse |
+| --- | --- | --- |
+| `python3 install.py install` | `python3 install.py install --skills-root "$HOME/.claude/skills"` | `python3 install.py install --skills-root <your Muse custom-skills folder>` |
+| `python3 install.py verify` | `python3 install.py verify --skills-root "$HOME/.claude/skills"` | `python3 install.py verify --skills-root <your Muse custom-skills folder>` |
+
+On **Grok** there is no installer: a shareable bot template maintained by Serena, the author's Grok-based assistant, carries the skill and drives the same local package.
 
 Start a new session and invoke `keynote-native` by name. Tell your assistant the local control directory if it cannot find it. This is a local skill, not a hosted plugin or a browser extension; actual Keynote app access depends on your host's tools and permissions. The installer will never overwrite an existing copy. [Trial installation, verification and reversible removal](docs/SETUP.md#optional-codex-skill) are documented.
 
@@ -114,6 +120,6 @@ Keynote Native itself is licensed under the [Mozilla Public License 2.0](LICENSE
 
 ## Contributing
 
-Please describe issues with the app and macOS versions, the command and sanitized diagnostic, and a minimal synthetic reproduction. Do not upload personal presentations, Apple theme files, copyrighted media, or secrets. For a proposed change, fork the repository and open a pull request once the repository is public. Changes to the upstream project require maintainer review.
+Please describe issues with the app and macOS versions, the command and sanitized diagnostic, and a minimal synthetic reproduction. Do not upload personal presentations, Apple theme files, copyrighted media, or secrets. For a proposed change, fork the repository and open a pull request. Changes to the upstream project require maintainer review.
 
 Made by John Irvine and Penny. Not affiliated with or endorsed by Apple, OpenAI or Anthropic.
